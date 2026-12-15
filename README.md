@@ -1,5 +1,17 @@
-# Introduction 
-This is a landing page for Mentor Embedded Android releases for Xilinx Zynq UltraScale+ MPSoC
+# Introduction
+This is a landing page for Android releases for AMD (Xilinx) Zynq UltraScale+ MPSoC. Android 6, 7 and 8 are the
+Mentor Embedded releases.
+
+## Android 17
+### Supported boards
+* [AMD ZCU104 Evaluation Kit][zcu104]
+* [AMD Kria KV260 Vision AI Starter Kit][kv260] - coming soon
+
+### Links and docs
+* [Features and repository layout][readme-android17]
+* [Build guide][build-android17]
+* [Flashing guide][flash-android17]
+* Latest Repo manifest file is in branch [zynqmp-android17-qpr2][manifest-android17]
 
 ## Android 6 Marshmallow
 ### Supported boards
@@ -33,6 +45,12 @@ This is a landing page for Mentor Embedded Android releases for Xilinx Zynq Ultr
 * [Getting Started Guide for the release based on Xilinx VCU TRD 2019.2][getting-started-android8-20192]
 * Latest Repo manifest file is in branch [zynqmp-android_8][manifest-android8]
 
+[zcu104]:https://www.amd.com/en/products/adaptive-socs-and-fpgas/evaluation-boards/zcu104.html "ZCU104"
+[kv260]:https://www.amd.com/en/products/system-on-modules/kria/k26/kv260-vision-starter-kit.html "Kria KV260"
+[readme-android17]:https://github.com/d953i/aosp-zynqmp-devices/tree/android17-qpr2#readme "AOSP 17 device tree for ZynqMP"
+[build-android17]:https://github.com/d953i/aosp-zynqmp-devices/tree/android17-qpr2#build "Building Android 17"
+[flash-android17]:https://github.com/d953i/aosp-zynqmp-devices/tree/android17-qpr2#flash "Flashing Android 17"
+[manifest-android17]:https://github.com/d953i/mpsoc-manifest/tree/zynqmp-android17-qpr2 "Repo manifest for Android 17 release"
 [getting-started-android6]: https://github.com/MentorEmbedded/mpsoc-manifest/wiki/Getting-Started-with-Android-6-for-Xilinx-Zynq-UltraScale--MPSoC "Getting Started for Android 6 Marshmallow"
 [manifest-android6]:https://github.com/MentorEmbedded/mpsoc-manifest/tree/zynqmp-android_6.0.1 "Repo manifest for Android 6 Marshmallow release"
 [zcu102]:https://www.xilinx.com/products/boards-and-kits/ek-u1-zcu102-es2-g.html "ZCU102"
