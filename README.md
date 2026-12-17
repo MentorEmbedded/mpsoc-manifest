@@ -5,7 +5,7 @@ Mentor Embedded releases.
 ## Android 17
 ### Supported boards
 * [AMD ZCU104 Evaluation Kit][zcu104]
-* [AMD Kria KV260 Vision AI Starter Kit][kv260] - coming soon
+* [AMD Kria KV260 Vision AI Starter Kit][kv260] - CPU only (no PL design); kv260_vcu with the VCU coming soon
 
 ### Links and docs
 * [Features and repository layout][readme-android17]
@@ -48,8 +48,8 @@ Mentor Embedded releases.
 [zcu104]:https://www.amd.com/en/products/adaptive-socs-and-fpgas/evaluation-boards/zcu104.html "ZCU104"
 [kv260]:https://www.amd.com/en/products/system-on-modules/kria/k26/kv260-vision-starter-kit.html "Kria KV260"
 [readme-android17]:https://github.com/d953i/aosp-zynqmp-devices/tree/android17-qpr2#readme "AOSP 17 device tree for ZynqMP"
-[build-android17]:https://github.com/d953i/aosp-zynqmp-devices/tree/android17-qpr2#build "Building Android 17"
-[flash-android17]:https://github.com/d953i/aosp-zynqmp-devices/tree/android17-qpr2#flash "Flashing Android 17"
+[build-android17]:https://github.com/d953i/aosp-zynqmp-devices/tree/android17-qpr2#4-build "Building Android 17"
+[flash-android17]:https://github.com/d953i/aosp-zynqmp-devices/tree/android17-qpr2#5-put-it-on-the-board "Flashing Android 17"
 [manifest-android17]:https://github.com/d953i/mpsoc-manifest/tree/zynqmp-android17-qpr2 "Repo manifest for Android 17 release"
 [getting-started-android6]: https://github.com/MentorEmbedded/mpsoc-manifest/wiki/Getting-Started-with-Android-6-for-Xilinx-Zynq-UltraScale--MPSoC "Getting Started for Android 6 Marshmallow"
 [manifest-android6]:https://github.com/MentorEmbedded/mpsoc-manifest/tree/zynqmp-android_6.0.1 "Repo manifest for Android 6 Marshmallow release"
