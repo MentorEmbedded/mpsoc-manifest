@@ -11,7 +11,7 @@ Mentor Embedded releases.
 * [Features and repository layout][readme-android17]
 * [Build guide][build-android17]
 * [Flashing guide][flash-android17]
-* [Prebuilt SD card images][releases-android17] (KV260)
+* [Prebuilt SD card images][releases-android17] (ZCU104 and KV260)
 * Latest Repo manifest file is in branch [zynqmp-android17-qpr2][manifest-android17]
 
 ## Android 6 Marshmallow
